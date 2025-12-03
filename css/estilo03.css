@@ -1,0 +1,125 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #0057A6; 
+    overflow-x: hidden;
+}
+
+.sec {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    padding: 20px 60px;
+}
+
+header {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .logo img {
+    width: 80px;
+}
+
+header ul {
+    display: flex;
+    gap: 20px;
+}
+
+header ul li {
+    list-style: none;
+}
+
+header ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.textBox {
+    width: 45%;
+    color: white;
+}
+
+.textBox h2 {
+    font-size: 60px;
+    font-weight: bold;
+}
+
+.textBox p {
+    margin-top: 10px;
+    font-size: 18px;
+    line-height: 1.4;
+}
+
+.imgBox {
+    width: 45%;
+    display: flex;
+    justify-content: center;
+}
+
+.imgBox img.pepsi {
+    width: 280px; 
+    max-width: 100%;
+    transition: 0.5s;
+}
+
+.thumb {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 150px;
+}
+
+.thumb li {
+    list-style: none;
+}
+
+.thumb li img {
+    width: 80px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.thumb li img:hover {
+    transform: scale(1.1);
+}
+
+
+@media (max-width: 800px) {
+    .content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .textBox, .imgBox {
+        width: 100%;
+    }
+
+    header ul {
+        gap: 10px;
+    }
+
+    .imgBox img.pepsi {
+        width: 200px;
+    }
+
+    .thumb li img {
+        width: 60px;
+    }
+}
